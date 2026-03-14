@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dress Drew</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>👔 Dress Drew</h1>
+      <p class="tagline">Your personal style assistant</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Search Section -->
+    <section class="card" id="search-section">
+      <h2>Search</h2>
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="What are you looking for? e.g. 'casual summer outfit'" />
+        <button id="search-btn" class="btn btn-primary">Search</button>
+      </div>
+      <div id="search-results"></div>
+    </section>
+
+    <!-- Profile Setup: Photo Upload -->
+    <section class="card" id="photo-section">
+      <h2>Profile Photos</h2>
+      <p class="section-desc">Upload photos of outfits you like or your current wardrobe.</p>
+
+      <div id="upload-zone" class="upload-zone">
+        <div class="upload-zone-content">
+          <span class="upload-icon">📸</span>
+          <p>Drag & drop photos here</p>
+          <p class="upload-hint">or click to browse</p>
+        </div>
+        <input type="file" id="file-input" multiple accept="image/*" />
+      </div>
+
+      <div id="photo-previews" class="photo-previews"></div>
+
+      <button id="analyze-btn" class="btn btn-secondary" style="display:none;">
+        ✨ Analyze Style
+      </button>
+      <div id="style-notes" class="style-notes"></div>
+    </section>
+
+    <!-- Profile Questions -->
+    <section class="card" id="profile-section">
+      <h2>Your Style Profile</h2>
+      <p class="section-desc">Tell us about your preferences so we can find your perfect fit.</p>
+
+      <!-- Sizes -->
+      <div class="form-row">
+        <div class="form-group">
+          <label for="top-size">Top Size</label>
+          <select id="top-size">
+            <option value="">Select</option>
+            <option>XS</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="bottom-size">Bottom Size</label>
+          <select id="bottom-size">
+            <option value="">Select</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="shoe-size">Shoe Size</label>
+          <select id="shoe-size">
+            <option value="">Select</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Budget -->
+      <div class="form-group">
+        <label for="budget">Budget Range</label>
+        <select id="budget">
+          <option value="">Select</option>
+          <option value="$ under $50">$ under $50</option>
+          <option value="$50-100">$50-100</option>
+          <option value="$100-200">$100-200</option>
+          <option value="$200+">$200+</option>
+        </select>
+      </div>
+
+      <!-- Colors Liked -->
+      <div class="form-group">
+        <label>Colors You Like</label>
+        <div id="colors-liked" class="chip-group" data-field="colorsLiked"></div>
+      </div>
+
+      <!-- Colors Disliked -->
+      <div class="form-group">
+        <label>Colors You Dislike</label>
+        <div id="colors-disliked" class="chip-group" data-field="colorsDisliked"></div>
+      </div>
+
+      <!-- Style Vibe -->
+      <div class="form-group">
+        <label>Style Vibe</label>
+        <div id="style-vibe" class="radio-group"></div>
+      </div>
+
+      <!-- Brands -->
+      <div class="form-group">
+        <label for="brands-liked">Brands You Like</label>
+        <input type="text" id="brands-liked" placeholder="e.g. J.Crew, Bonobos, Nike" />
+      </div>
+
+      <button id="save-profile-btn" class="btn btn-primary btn-block">💾 Save Profile</button>
+      <div id="save-status" class="save-status"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Dress Drew &mdash; Look good, feel good.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
